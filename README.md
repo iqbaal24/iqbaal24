@@ -1,49 +1,28 @@
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:1f6feb&height=150&section=header&text=Mohammad%20Iqbal&fontColor=ffffff&fontSize=42&fontAlignY=40&desc=Fullstack%20Developer%20%C2%B7%20Laravel%20%C2%B7%20Next.js%20%C2%B7%20Flutter&descSize=16&descAlignY=62" width="100%" alt="header" />
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mohammad-iqbal-766023386)
-[![Email](https://img.shields.io/badge/iqbalop098@gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:iqbalop098@gmail.com)
-[![Followers](https://img.shields.io/github/followers/iqbaal24?style=flat-square&logo=github&label=Followers&color=1f6feb)](https://github.com/iqbaal24?tab=followers)
-
-</div>
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/hero-mobile-dark.svg" />
+  <source media="(max-width: 600px)" srcset="assets/hero-mobile-light.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg" />
+  <img src="assets/hero-light.svg" width="100%" alt="Mohammad Iqbal, fullstack developer for web and mobile. A request travels from a Next.js site or Flutter app to a Laravel API, then to a MySQL or PostgreSQL database or a Python data service, and back. Open to a 2026 internship." />
+</picture>
 
 ## About
 
-I'm an Applied Bachelor's (D4) Informatics Engineering student who likes building applications
-end to end — designing the database, wiring the REST API, then polishing the UI until it's
-actually pleasant to use.
+I'm an Applied Bachelor's (D4) Informatics Engineering student who likes building applications end to end: designing the database, wiring the REST API, then polishing the UI until it's actually pleasant to use.
 
-My main stack is **Laravel** for the backend, **Next.js/React** for the web, and **Flutter** for
-mobile. Alongside that I work with **Python** for machine learning and computer vision, mostly
-clustering, regression, and image processing.
+Alongside that I work with **Python** for machine learning and computer vision, mostly clustering, regression, and image processing.
 
-Right now I'm looking for a **fullstack internship (2026)** where I can ship real features with a
-team — onsite in Indonesia or remote.
+## What I work with
 
-## Tech stack
+<table>
+  <tr><td><b>Backend</b></td><td>Laravel, PHP 8.3, Filament, REST API, MySQL, PostgreSQL</td></tr>
+  <tr><td><b>Web</b></td><td>Next.js, React, TypeScript, Tailwind CSS, Blade</td></tr>
+  <tr><td><b>Mobile</b></td><td>Flutter, Dart, React Native</td></tr>
+  <tr><td><b>Data</b></td><td>Python, scikit-learn, OpenCV, Jupyter</td></tr>
+  <tr><td><b>Tools</b></td><td>Git, GitHub, Postman, Docker (basics), Vercel</td></tr>
+</table>
 
-```
-Backend    Laravel · PHP 8.3 · Filament · REST API · MySQL · PostgreSQL
-Frontend   Next.js · React · TypeScript · Tailwind CSS · Blade
-Mobile     Flutter · Dart · React Native
-Data       Python · scikit-learn · OpenCV · Jupyter
-Tools      Git · GitHub · Postman · Docker (basics) · Vercel
-```
+## Let's work together
 
-## GitHub stats
+I'm looking for a **fullstack internship (2026)** where I can ship real features with a team, onsite in Indonesia or remote.
 
-<div align="center">
-
-<img src="https://streak-stats.demolab.com?user=iqbaal24&theme=tokyonight&hide_border=true" alt="contribution streak" />
-
-</div>
-
-## Contact
-
-Open to internship opportunities and collaborations.
-
-- Email: [iqbalop098@gmail.com](mailto:iqbalop098@gmail.com)
-- LinkedIn: [mohammad-iqbal-766023386](https://www.linkedin.com/in/mohammad-iqbal-766023386)
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:1f6feb&height=90&section=footer" width="100%" alt="footer" />
+**[Email me](mailto:iqbalop098@gmail.com)** &nbsp;·&nbsp; **[LinkedIn](https://www.linkedin.com/in/mohammad-iqbal-766023386)**
