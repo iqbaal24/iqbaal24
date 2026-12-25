@@ -1,7 +1,9 @@
-<picture>
-  <source media="(max-width: 600px)" srcset="assets/header-mobile.svg" />
-  <img src="assets/header.svg" width="100%" alt="Mohammad Iqbal, Fullstack Developer. D4 Informatics Engineering student, available for an internship in 2026." />
-</picture>
+<a href="https://www.iqbaal.web.id/">
+  <picture>
+    <source media="(max-width: 600px)" srcset="assets/orbit-mobile.svg" />
+    <img src="assets/orbit.svg" width="100%" alt="Iqbaal's Portfolio. Hi, I'm Mohammad Iqbal. I write clean code, build reliable systems, and craft products that feel right. Open to new projects. Visit iqbaal.web.id" />
+  </picture>
+</a>
 
 ## Profile
 
@@ -26,5 +28,6 @@ Seeking a fullstack developer internship in 2026, onsite in Indonesia or remote.
 
 ## Contact
 
+- Website: [iqbaal.web.id](https://www.iqbaal.web.id/)
 - Email: [iqbalop098@gmail.com](mailto:iqbalop098@gmail.com)
 - LinkedIn: [mohammad-iqbal-766023386](https://www.linkedin.com/in/mohammad-iqbal-766023386)
